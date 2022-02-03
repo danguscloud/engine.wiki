@@ -3,13 +3,13 @@ References to the [tech stack](https://github.com/danguscloud/engine/wiki/Tech-S
 * Scalable Network
 * DNS
   * k8s?
-  * see [Network-Architecture-Notes](https://github.com/danguscloud/api_gateway/wiki/Network-Architecture-Notes)
+  * see [Network-Architecture-Notes](https://github.com/danguscloud/engine/wiki/Network-Architecture)
 * Load balancer
   * k8s?
-  * see [Network-Architecture-Notes](https://github.com/danguscloud/api_gateway/wiki/Network-Architecture-Notes)
+  * see [Network-Architecture-Notes](https://github.com/danguscloud/engine/wiki/Network-Architecture)
 * API Exchange
   * Authorization Service
-  * see [Network-Architecture-Notes](https://github.com/danguscloud/api_gateway/wiki/Network-Architecture-Notes)
+  * see [Network-Architecture-Notes](https://github.com/danguscloud/engine/wiki/Network-Architecture)
 * encrypted credential vault Store
 * Application service
 * User/Group Service
