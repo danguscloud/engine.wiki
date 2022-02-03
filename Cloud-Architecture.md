@@ -3,6 +3,7 @@ References to the [tech stack](https://github.com/danguscloud/engine/wiki/Tech-S
 * Scalable Network
 * DNS
   * k8s?
+  * see [Network-Architecture-Notes](https://github.com/danguscloud/api_gateway/wiki/Network-Architecture-Notes)
 * Load balancer
   * k8s?
 * API Exchange
