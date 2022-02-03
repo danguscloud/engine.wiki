@@ -1,4 +1,4 @@
-References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wiki/Tech-Stack).
+References to the [tech stack](https://github.com/danguscloud/wiki/Tech-Stack).
 
 * Scalable Network
 * DNS
